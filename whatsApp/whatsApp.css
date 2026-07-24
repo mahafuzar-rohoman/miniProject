@@ -1,0 +1,50 @@
+*,
+::before,
+::after {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+.chat-app{
+    width: 100%;
+    max-width: 390px;
+    height: 100vh;
+    margin: 20px auto;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    border-radius:20px;
+}
+/* header section  */
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    background-attachment: fixed;
+    align-items: center;
+    padding: 10px 0;
+}
+.chat-header button {
+    border: none;
+    background: white;
+}
+.user-info {
+    display: flex;
+    justify-content: space-between;
+}
+.profile-btn i {
+    font-size: 25px;
+}
+.user-details h2 {
+    font-size: 17px;
+}
+.chat-header button i {
+    margin: 0 12px;
+}
+
+
+
+.chat-footer {
+    bottom:0;
+}
