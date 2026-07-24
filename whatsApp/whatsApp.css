@@ -8,6 +8,7 @@
 
 
 .chat-app{
+    background-image: url("bodyBackground.jpg");
     width: 100%;
     max-width: 390px;
     height: 100vh;
@@ -15,6 +16,8 @@
     overflow: hidden;
     border: 1px solid #ccc;
     border-radius:20px;
+    display: flex;
+    flex-direction: column;
 }
 /* header section  */
 .chat-header {
@@ -24,6 +27,7 @@
     background-attachment: fixed;
     align-items: center;
     padding: 10px 0;
+    position: relative;
 }
 .chat-header button {
     border: none;
@@ -43,8 +47,88 @@
     margin: 0 12px;
 }
 
+/* setting list  */
+.settingList {
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    background: white;
+    width: 200px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.settingList ul li {
+    list-style:  none;
+    margin: 5px 0;
+    font-size: 15px;
+    padding: 5px;
+}
+.settingList ul li:hover {
+    background: #ded9d9;
+    border-radius: 20px;
+   
+    cursor: pointer;
+}
+.settingList ul li i {
+   font-size: 12px;
+}
 
 
+
+
+/* chat body  */
+.chet-body {
+    flex: 1;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+   
+}
+
+
+
+
+/* footer section  */
 .chat-footer {
-    bottom:0;
+    height: 60px;
+    display: flex;
+    left: 0;
+    align-items: center;
+    justify-content: space-around;
+    background:white;
+    border-radius: 30px;
+}
+
+.chat-footer button {
+    border: none;
+    background: white;
+}
+.chat-footer button i {
+     margin: 0 10px;
+}
+.input-section input {
+   border: none;
+   outline: none;
+   font-size: 17px;
+}
+.voice-send button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #25D366;
+    color: white;
+    cursor: pointer;
+}
+.voice-send button i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.microphoneBtn {
+    /* display: none; */
+}
+.sendBtn {
+    display: none;
 }
