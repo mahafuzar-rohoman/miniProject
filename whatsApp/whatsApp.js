@@ -16,7 +16,7 @@ const microphoneBtn = document.querySelector(".microphoneBtn")
 const sendBtn = document.querySelector(".sendBtn")
 const inputElement = document.querySelector(".typeMassages") 
 const chatBody = document.querySelector(".userText") 
-
+const chetBody = document.querySelector(".chet-body")
 
 function button (  ) {
     let inputValue = inputElement.value 
@@ -41,10 +41,10 @@ function sendMassages () {
         div.appendChild(p)
         p.textContent = input 
         chatBody.appendChild(div)
-        p.classList.add("userTextStyle")
+        p.classList.add("userTextStyle") 
         inputElement.value = ""
         inputElement.focus()
-        
+        chetBody.scrollTop = chetBody.scrollHeight
 }
     
 sendBtn.addEventListener("click", sendMassages)
@@ -79,16 +79,9 @@ function messageFunction () {
        messageText.classList.add("messagesTextUser")
        message.appendChild(messageText)
        chatBodyRohim .appendChild(message)
-       console.log("message")
-       let checkScroll = chatBodyRohim.scrollTo({
-        top : 300,
-        behavior : "smooth",
-       
-       });
-       console.log(checkScroll)
-
-    //    inputElementR.value = ""
+        inputElementR.value = ""
        inputElementR.focus()
+       chatBodyRohim.scrollTop = chatBodyRohim.scrollHeight
 }
  sendBtnR.addEventListener("click", messageFunction )  
     
