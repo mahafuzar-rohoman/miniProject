@@ -159,3 +159,38 @@
 .sendBtn {
     display: none;
 }
+
+/* user rohim  */ 
+
+.chat-bodyRohim {
+    flex: 1; 
+    flex-direction: column;
+    text-align: right;
+    overflow-y: auto;
+    padding: 15px;
+}
+.microphoneBtnR {
+    display: block;
+}
+.sendBtnR {
+    display: none;
+}
+.messagesTextUser {
+     display: inline-block;
+    max-width: 75%;
+
+    background: #DCF8C6;
+    color: #111B21;
+
+    padding: 8px 12px;
+
+    border-radius: 10px 10px 2px 10px;
+
+    font-size: 14px;
+    font-family: sans-serif;
+    line-height: 1.4;
+
+    word-break: break-word;
+     box-shadow: 0 1px 2px rgba(0,0,0,.08);
+     margin: 10px 0;
+}
