@@ -42,6 +42,14 @@ function sendMassages () {
         p.textContent = input 
         chatBody.appendChild(div)
         p.classList.add("userTextStyle") 
+
+
+        let sendUserDiv = document.createElement("div") 
+        let sendUserSpan = document.createElement("span")
+            sendUserSpan.textContent = input 
+            sendUserDiv.appendChild(sendUserSpan)
+             
+
         inputElement.value = ""
         inputElement.focus()
         chetBody.scrollTop = chetBody.scrollHeight
@@ -51,11 +59,7 @@ sendBtn.addEventListener("click", sendMassages)
  
 
 
-// user rohim 
-const chatBodyRohim = document.querySelector(".chat-bodyRohim")
-const microphoneBtnR = document.querySelector(".microphoneBtnR") 
-const sendBtnR = document.querySelector(".sendBtnR")
-const inputElementR = document.querySelector(".inputElementR")
+
 
 
 function buttonOlterner () {
